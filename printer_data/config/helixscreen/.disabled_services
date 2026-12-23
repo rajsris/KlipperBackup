@@ -1,0 +1,2 @@
+systemd:KlipperScreen
+systemd-dropin:KlipperScreen.service
